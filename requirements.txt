@@ -1,0 +1,10 @@
+pymongo
+dnspython
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+plotly
+matplotlib
+seaborn
