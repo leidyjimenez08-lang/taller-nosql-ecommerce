@@ -4,7 +4,10 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Actividad 4: Talleres NoSQL y Machine Learning (ecommerce_taller) — Normas APA 7</title>
+    <title>Actividad 4: Talleres NoSQL y Machine Learning (ecommerce_taller) — Leidy Tatiana Jimenez Vanegas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet" />
     <style>
         *,
         *::before,
@@ -15,29 +18,33 @@
         }
 
         :root {
-            --font-body: Georgia, "Times New Roman", Times, serif;
-            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            --font-mono: Consolas, "Courier New", monospace;
+            --font-display: "Lora", Georgia, "Times New Roman", serif;
+            --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --font-mono: "JetBrains Mono", Consolas, "Courier New", monospace;
 
-            --color-primary: #1e3a8a;
-            --color-primary-soft: #2563eb;
-            --color-link: #1d4ed8;
-            --color-link-border: #93c5fd;
+            --color-primary: #6d1d4a;
+            --color-primary-soft: #9d2b6b;
+            --color-accent: #be185d;
+            --color-accent-bg: #fdf2f7;
+            --color-accent-soft: #fbcfe8;
+            --color-link: #9d174d;
+            --color-link-border: #f472b6;
 
-            --color-text-main: #1e293b;
-            --color-text-muted: #475569;
-            --color-text-light: #64748b;
+            --color-text-main: #272028;
+            --color-text-muted: #5c4d5b;
+            --color-text-light: #8a7887;
 
-            --color-border-subtle: #e2e8f0;
-            --color-border-mid: #cbd5e1;
+            --color-bg-page: #f9f3f6;
+            --color-border-subtle: #eedce6;
+            --color-border-mid: #dfc2d2;
         }
 
         body {
-            font-family: var(--font-body);
-            background-color: #f1f5f9;
+            font-family: var(--font-sans);
+            background: linear-gradient(180deg, #faf3f7 0%, #f4ebf0 100%);
             color: var(--color-text-main);
-            line-height: 1.5;
-            font-size: 9.5pt;
+            line-height: 1.58;
+            font-size: 9.2pt;
             -webkit-font-smoothing: antialiased;
         }
 
@@ -50,31 +57,37 @@
         }
 
         .btn-print {
-            padding: 0.45rem 0.9rem;
-            border: 1px solid var(--color-border-mid);
-            background: #ffffff;
-            color: var(--color-primary);
-            font-size: 8.5pt;
+            padding: 0.5rem 1.05rem;
+            border: 1px solid var(--color-primary-soft);
+            background: var(--color-primary);
+            color: #ffffff;
+            font-size: 8.4pt;
             font-weight: 600;
-            border-radius: 4px;
+            border-radius: 999px;
             cursor: pointer;
+            box-shadow: 0 2px 8px rgba(109, 29, 74, 0.18);
+            transition: background 0.15s ease, transform 0.15s ease;
         }
 
         .btn-print:hover {
-            background: #f8fafc;
+            background: var(--color-primary-soft);
+            transform: translateY(-1px);
         }
 
         /* CONTENEDOR PRINCIPAL DEL DOCUMENTO */
         .document-wrapper {
             max-width: 820px;
-            margin: 1rem auto 2rem;
+            margin: 1rem auto 2.2rem;
             background: #ffffff;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+            box-shadow: 0 10px 30px rgba(109, 29, 74, 0.08);
             border: 1px solid var(--color-border-subtle);
+            border-top: 5px solid var(--color-primary);
+            border-radius: 10px;
+            overflow: hidden;
         }
 
         .doc-page {
-            padding: 2.5rem 3rem 2.5rem 3rem;
+            padding: 2.4rem 3rem;
             position: relative;
             display: flex;
             flex-direction: column;
@@ -83,17 +96,17 @@
         .page-break {
             page-break-after: always;
             break-after: page;
-            border-bottom: 1px solid var(--color-border-subtle);
+            border-bottom: 1px dashed var(--color-border-mid);
         }
 
-        /* ENCABEZADOS DE PÁGINA (RUNNING HEADER APA 7) */
+        /* ENCABEZADOS DE PÁGINA */
         .apa-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
             border-bottom: 1px solid var(--color-border-subtle);
-            padding-bottom: 0.4rem;
-            margin-bottom: 1.4rem;
+            padding-bottom: 0.45rem;
+            margin-bottom: 1.35rem;
             font-family: var(--font-sans);
         }
 
@@ -104,75 +117,91 @@
         }
 
         .running-head {
-            font-size: 7.5pt;
+            font-size: 7.3pt;
             font-weight: 600;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.09em;
             text-transform: uppercase;
             color: var(--color-text-light);
         }
 
         .page-num {
-            font-size: 8.5pt;
-            font-weight: bold;
+            font-size: 8pt;
+            font-weight: 700;
             color: var(--color-primary);
+            background: var(--color-accent-bg);
+            border: 1px solid var(--color-accent-soft);
+            padding: 0.12rem 0.55rem;
+            border-radius: 999px;
             font-variant-numeric: tabular-nums;
         }
 
-        /* ENCABEZADO / PORTADA COMPACTA APA 7 */
+        /* PORTADA EDITORIAL FEMENINA */
         .cover-block {
             text-align: center;
-            padding: 0.5rem 0 1.35rem;
-            margin-bottom: 1.35rem;
-            border-bottom: 2px solid var(--color-primary);
+            padding: 1.25rem 1.5rem 1.45rem;
+            margin-bottom: 1.4rem;
+            background: linear-gradient(135deg, #fdf4f8 0%, #fff9fc 60%, #f9eef4 100%);
+            border: 1px solid var(--color-border-subtle);
+            border-left: 4px solid var(--color-primary);
+            border-radius: 8px;
         }
 
         .cover-title {
-            font-size: 1.4rem;
-            font-weight: bold;
-            line-height: 1.32;
-            margin-bottom: 0.5rem;
+            font-family: var(--font-display);
+            font-size: 1.36rem;
+            font-weight: 700;
+            line-height: 1.34;
+            margin-bottom: 0.55rem;
             color: var(--color-primary);
-            padding: 0 0.5rem;
+            padding: 0 0.25rem;
         }
 
         .cover-subtitle {
-            font-size: 0.98rem;
+            font-family: var(--font-display);
+            font-size: 0.94rem;
             font-style: italic;
             color: var(--color-text-muted);
             margin-bottom: 1rem;
-            padding: 0 1rem;
+            padding: 0 0.75rem;
         }
 
         .cover-metadata {
-            font-size: 9.2pt;
+            font-size: 8.8pt;
             line-height: 1.65;
             color: var(--color-text-main);
+            border-top: 1px solid var(--color-border-subtle);
+            padding-top: 0.75rem;
         }
 
         .cover-metadata .student-name {
+            font-family: var(--font-display);
             font-weight: 700;
             color: var(--color-primary);
-            font-size: 10pt;
-            margin-bottom: 0.1rem;
+            font-size: 10.6pt;
+            letter-spacing: 0.01em;
+            margin-bottom: 0.15rem;
         }
 
         .cover-author-note {
             margin-top: auto;
             text-align: left;
-            border-top: 2px solid var(--color-primary);
-            padding-top: 1.25rem;
-            font-size: 8.8pt;
+            background: var(--color-accent-bg);
+            border: 1px solid var(--color-border-subtle);
+            border-top: 3px solid var(--color-primary);
+            border-radius: 8px;
+            padding: 1.15rem 1.35rem;
+            font-size: 8.6pt;
             line-height: 1.55;
         }
 
         .cover-author-note-title {
-            font-weight: bold;
+            font-family: var(--font-display);
+            font-weight: 700;
             text-align: center;
-            margin-bottom: 0.75rem;
-            font-size: 9.5pt;
+            margin-bottom: 0.65rem;
+            font-size: 9.6pt;
             color: var(--color-primary);
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.02em;
         }
 
         .cover-author-note p {
@@ -184,29 +213,32 @@
             list-style: none;
             margin: 0;
             padding: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 0.65rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.55rem;
         }
 
         .author-links-list li {
             display: flex;
             flex-direction: column;
-            gap: 0.15rem;
-            padding-left: 0.75rem;
-            border-left: 2px solid var(--color-border-mid);
+            gap: 0.12rem;
+            padding: 0.45rem 0.75rem;
+            background: #ffffff;
+            border-radius: 6px;
+            border: 1px solid var(--color-border-subtle);
+            border-left: 3px solid var(--color-primary-soft);
         }
 
         .author-link-label {
             font-family: var(--font-sans);
-            font-size: 8.2pt;
+            font-size: 8pt;
             font-weight: 700;
-            color: var(--color-text-main);
+            color: var(--color-primary);
         }
 
         .author-links-list a.apa-link {
             font-family: var(--font-mono);
-            font-size: 7.8pt;
+            font-size: 7.5pt;
             font-weight: 500;
             word-break: normal;
             overflow-wrap: anywhere;
@@ -220,22 +252,28 @@
             font-weight: 600;
             border-bottom: 1px solid var(--color-link-border);
             word-break: break-all;
+            transition: color 0.15s ease, border-color 0.15s ease;
         }
 
         a.apa-link:hover {
-            border-bottom-color: var(--color-link);
+            color: var(--color-primary);
+            border-bottom-color: var(--color-primary);
         }
 
         code {
             font-family: var(--font-mono);
-            font-size: 0.85em;
+            font-size: 0.84em;
             color: var(--color-primary);
+            background: var(--color-accent-bg);
+            padding: 0.06rem 0.28rem;
+            border-radius: 4px;
         }
 
-        /* JERARQUÍA DE TÍTULOS APA 7 */
+        /* JERARQUÍA DE TÍTULOS */
         h1.apa-h1 {
+            font-family: var(--font-display);
             font-size: 1.2rem;
-            font-weight: bold;
+            font-weight: 700;
             text-align: center;
             margin-top: 0.2rem;
             margin-bottom: 0.9rem;
@@ -243,19 +281,21 @@
         }
 
         h2.apa-h2 {
-            font-size: 1.03rem;
-            font-weight: bold;
+            font-family: var(--font-display);
+            font-size: 1.06rem;
+            font-weight: 700;
             text-align: left;
-            margin-top: 1.15rem;
-            margin-bottom: 0.45rem;
+            margin-top: 1.2rem;
+            margin-bottom: 0.5rem;
             color: var(--color-primary);
-            border-bottom: 1.5px solid var(--color-border-subtle);
-            padding-bottom: 0.2rem;
+            border-bottom: 1.5px solid var(--color-accent-soft);
+            padding-bottom: 0.24rem;
         }
 
         h3.apa-h3 {
+            font-family: var(--font-display);
             font-size: 0.94rem;
-            font-weight: bold;
+            font-weight: 600;
             font-style: italic;
             text-align: left;
             margin-top: 0.8rem;
@@ -264,37 +304,46 @@
         }
 
         p {
-            margin-bottom: 0.6rem;
+            margin-bottom: 0.62rem;
             text-align: justify;
             color: var(--color-text-main);
         }
 
         ul.apa-list {
-            margin: 0.35rem 0 0.7rem 1.4rem;
+            margin: 0.4rem 0 0.75rem 1.35rem;
             color: var(--color-text-main);
         }
 
         ul.apa-list li {
-            margin-bottom: 0.3rem;
+            margin-bottom: 0.32rem;
             text-align: justify;
         }
 
-        /* TABLAS EN FORMATO APA 7 */
+        ul.apa-list li::marker {
+            color: var(--color-primary-soft);
+        }
+
+        /* TABLAS EDITORIALES */
         .table-caption {
             margin-top: 0.85rem;
-            margin-bottom: 0.35rem;
-            font-size: 9pt;
+            margin-bottom: 0.38rem;
+            font-size: 8.8pt;
         }
 
         .table-caption .table-num {
-            display: block;
-            font-weight: bold;
+            display: inline-block;
+            font-weight: 700;
             color: var(--color-primary);
             font-family: var(--font-sans);
+            text-transform: uppercase;
+            font-size: 7.8pt;
+            letter-spacing: 0.05em;
+            margin-right: 0.35rem;
         }
 
         .table-caption .table-title {
             display: block;
+            font-family: var(--font-display);
             font-style: italic;
             color: var(--color-text-muted);
         }
@@ -304,14 +353,14 @@
             border-collapse: collapse;
             border-top: 2px solid var(--color-primary);
             border-bottom: 2px solid var(--color-primary);
-            margin-bottom: 0.35rem;
+            margin-bottom: 0.38rem;
             font-family: var(--font-sans);
-            font-size: 8.3pt;
+            font-size: 8.15pt;
         }
 
         table.apa-table th,
         table.apa-table td {
-            padding: 0.48rem 0.55rem;
+            padding: 0.5rem 0.58rem;
             text-align: left;
             vertical-align: top;
             border-bottom: 1px solid var(--color-border-subtle);
@@ -321,7 +370,11 @@
             font-weight: 700;
             color: var(--color-primary);
             border-bottom: 1.5px solid var(--color-border-mid);
-            background-color: #f8fafc;
+            background-color: var(--color-accent-bg);
+        }
+
+        table.apa-table tbody tr:nth-child(even) {
+            background-color: #fefbfd;
         }
 
         table.apa-table tr:last-child td {
@@ -329,7 +382,7 @@
         }
 
         .table-note {
-            font-size: 8pt;
+            font-size: 7.9pt;
             color: var(--color-text-muted);
             font-style: italic;
             margin-bottom: 0.85rem;
@@ -349,10 +402,12 @@
                 max-width: 100%;
                 box-shadow: none;
                 border: none;
+                border-top: 4px solid var(--color-primary);
+                border-radius: 0;
             }
 
             .doc-page {
-                padding: 1.5rem 2rem;
+                padding: 1.4rem 1.8rem;
                 min-height: auto;
             }
 
