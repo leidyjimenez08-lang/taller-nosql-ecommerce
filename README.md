@@ -8,9 +8,9 @@ Este repositorio contiene el material completo para desarrollar la ruta de traba
 ## 🔗 Enlaces de Entregables (Despliegue Web)
 
 ### 👤 Fase 1: Talleres Individuales
-* **Taller 1 (Consultas NoSQL)**
-* **Taller 2 (Modelos Supervisados - HTML)**
-* **Taller 3 (Modelos No Supervisados - HTML)**
+* **Taller 1 (Consultas NoSQL en MongoDB):** [`taller_consultas.mongodb.js`](https://github.com/leidyjimenez08-lang/taller-nosql-ecommerce/blob/main/taller_consultas.mongodb.js)
+* **Taller 2 (Modelos Supervisados - HTML):** [Ver en GitHub Pages (`Taller_nosql.html`)](https://leidyjimenez08-lang.github.io/taller-nosql-ecommerce/Taller_nosql.html)
+* **Taller 3 (Modelos No Supervisados - HTML):** [Ver en GitHub Pages (`Taller_ML_no_supervisado.html`)](https://leidyjimenez08-lang.github.io/taller-nosql-ecommerce/Taller_ML_no_supervisado.html)
 
 ### 👥 Fase 2: Proyecto Grupal (Actividad 4)
 * **📓 Notebook Grupal en formato HTML (GitHub Pages)**
